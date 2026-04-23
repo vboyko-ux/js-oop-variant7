@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Arena OOP | Вадим Бойко</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>⚔️ RPG OOP Arena</h1>
+            <p>Практична 11 (Класи та ООП) | Розробник: Вадим Бойко</p>
+        </header>
+
+        <main class="dashboard">
+            <section class="creation-panel">
+                <h2>Створити героя</h2>
+                <div class="form-group">
+                    <input type="text" id="charName" placeholder="Ім'я персонажа..." autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <select id="charClass">
+                        <option value="warrior">🛡️ Warrior (Воїн)</option>
+                        <option value="mage">🔮 Mage (Маг)</option>
+                        <option value="rogue">🗡️ Rogue (Розбійник)</option>
+                    </select>
+                </div>
+                <button id="btnCreate">Додати на арену</button>
+                
+                <div class="battle-controls">
+                    <h2>Керування боєм</h2>
+                    <select id="attackerSelect"><option value="">-- Атакуючий --</option></select>
+                    <select id="targetSelect"><option value="">-- Ціль --</option></select>
+                    <button id="btnAttack" class="btn-danger">⚔️ Атакувати</button>
+                    <button id="btnHeal" class="btn-success">💊 Зілля здоров'я</button>
+                </div>
+            </section>
+
+            <section class="arena-panel">
+                <h2>Арена</h2>
+                <div id="arena" class="arena-grid">
+                    </div>
+            </section>
+
+            <section class="log-panel">
+                <h2>Бойовий журнал</h2>
+                <div id="battleLog" class="log-box">Очікування героїв...</div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
